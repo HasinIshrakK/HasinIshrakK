@@ -17,7 +17,7 @@ Passionate MERN stack developer who loves building clean, scalable web applicati
 I enjoy solving problems, learning new technologies, and improving my design + development workflow.
 
 - 🔭 I’m currently working on a **scholarship providing web application**
-- 🌱 I’m exploring **C and Data Structure Algorithm** to make better software
+- 🌱 I’m exploring **C++ and Data Structure Algorithm** to make better software
 - ⚡ I enjoy **exploring different fields of IT** to understand software better and make better ones
 
 <br/>
